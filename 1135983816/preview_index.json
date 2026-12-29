@@ -1,7 +1,7 @@
 {
   "qq_number": "2971841984",
   "group_number": "1135983816",
-  "updated_at": "2026-12-29T10:47:44+00:00",
+  "updated_at": "2026-12-29T10:49:51+00:00",
   "skins": [
     {
       "name": "Kyon-Rhythms-脆",
@@ -16,6 +16,13 @@
       "thumb": "time-脆.bdi_py_26_light_thumb.png",
       "full": "time-脆.bdi_py_26_light_thumb.png",
       "file_id": "8033985bb3bfdca95491b17a1d0c4f2d"
+    },
+    {
+      "name": "kyon萌之物-脆",
+      "file": "萌之物-脆.bdi",
+      "thumb": "萌之物-脆.bdi_py_26_light_thumb.png",
+      "full": "萌之物-脆.bdi_py_26_light_thumb.png",
+      "file_id": "f29faffbbb0cf92089dc84ef50d42f47"
     }
   ]
 }
